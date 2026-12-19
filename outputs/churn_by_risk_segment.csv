@@ -1,0 +1,4 @@
+risk_segment,customers,churn_rate
+High,12920,0.1233
+Low,47796,0.0351
+Medium,39134,0.044

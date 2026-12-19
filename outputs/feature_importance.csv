@@ -1,0 +1,33 @@
+,importance
+account_tenure_months,0.5009318026184704
+failed_payments_6m,0.38593351139982285
+employment_type_Unknown,0.3208602079869092
+support_tickets_6m,0.2517695562400419
+app_plan_Premium,0.24572363650792356
+days_since_last_login,0.23894908283403055
+risk_segment_Medium,0.19991747833887308
+auto_save_enabled,0.19835101481757153
+risk_segment_High,0.19743406865994645
+risk_segment_Low,0.1719607928288265
+region_Metro,0.09888060239026243
+employment_type_Unemployed,0.08480148280866157
+region_Tier 2,0.06801826564836372
+app_plan_Basic,0.06670162717959038
+app_plan_Plus,0.06241513247493854
+app_plan_Unknown,0.05783732565435837
+annual_income_inr,0.051186964348004405
+age,0.04918813875422393
+employment_type_Gig/Contract,0.04061299651128672
+spend_per_txn,0.03507577014551814
+monthly_spend_inr,0.03162775754492086
+region_Tier 1,0.025382135981202546
+balance_to_income,0.024787000357755794
+employment_type_Student,0.019440913433472266
+monthly_transactions,0.0181681148390375
+region_Rural,0.0178368015120746
+average_balance_inr,0.017562072227831335
+employment_type_Self-employed,0.010863431220858302
+employment_type_Salaried,0.009302818495122898
+has_failed_payment,0.0031573853106644624
+has_savings_goal,0.002167815238350915
+inactive_30d,0.0

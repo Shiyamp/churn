@@ -1,0 +1,5 @@
+app_plan,customers,churn_rate
+Basic,54146,0.0517
+Plus,31535,0.0505
+Premium,12961,0.0416
+Unknown,1208,0.0497

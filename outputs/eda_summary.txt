@@ -1,0 +1,167 @@
+1. OVERALL CHURN RATE: 5.00%  (churned 4,993 of 99,850; imbalance ratio 19.0 : 1)
+
+2. CHURN RATE BY CATEGORY
+
+region
+        customers  churn_rate
+region                       
+Metro       31707      0.0489
+Rural       11989      0.0540
+Tier 1      27320      0.0497
+Tier 2      28834      0.0498
+
+employment_type
+                 customers  churn_rate
+employment_type                       
+Gig/Contract         15571      0.0512
+Salaried             47661      0.0493
+Self-employed        18566      0.0513
+Student               7721      0.0504
+Unemployed            7795      0.0527
+Unknown               2536      0.0363
+
+app_plan
+          customers  churn_rate
+app_plan                       
+Basic         54146      0.0517
+Plus          31535      0.0505
+Premium       12961      0.0416
+Unknown        1208      0.0497
+
+risk_segment
+              customers  churn_rate
+risk_segment                       
+High              12920      0.1233
+Low               47796      0.0351
+Medium            39134      0.0440
+
+age_band
+          customers  churn_rate
+age_band                       
+18-25         16985      0.0490
+26-35         31088      0.0508
+36-45         32301      0.0508
+46-55         15619      0.0495
+56+            3857      0.0433
+
+tenure_band
+             customers  churn_rate
+tenure_band                       
+0-12             16667      0.0862
+13-24            16610      0.0680
+25-48            33411      0.0458
+49-72            33162      0.0271
+
+income_band
+             customers  churn_rate
+income_band                       
+Q1 lowest        19971      0.0533
+Q2               19970      0.0483
+Q3               19969      0.0508
+Q4               19970      0.0502
+Q5 highest       19970      0.0475
+
+has_savings_goal
+                  customers  churn_rate
+has_savings_goal                       
+0                     57669      0.0535
+1                     42181      0.0452
+
+auto_save_enabled
+                   customers  churn_rate
+auto_save_enabled                       
+0                      63974      0.0567
+1                      35876      0.0380
+
+3. DESCRIPTIVE STATISTICS (original, uncapped values)
+                             count      mean       std       min       25%       50%       75%        95%         max
+age                        99850.0     36.25     10.53     18.00     29.00     36.00     43.00      54.00       75.00
+annual_income_inr_raw      99850.0  60571.01  39170.43  12000.00  36648.00  52121.50  73955.00  127429.30  2350386.71
+account_tenure_months      99850.0     36.46     20.76      1.00     18.00     37.00     54.00      69.00       72.00
+monthly_transactions       99850.0      7.78      3.17      0.00      6.00      7.00     10.00      13.00       29.00
+monthly_spend_inr_raw      99850.0    803.72    504.92     42.73    524.09    707.52    987.17    1537.98    23671.62
+average_balance_inr_raw    99850.0   9283.86   9678.28    993.22   5262.55   7431.81  10699.15   20502.01   780080.06
+failed_payments_6m         99850.0      0.38      0.70      0.00      0.00      0.00      1.00       2.00        7.00
+support_tickets_6m         99850.0      0.57      0.82      0.00      0.00      0.00      1.00       2.00        9.00
+days_since_last_login_raw  99850.0     11.04      9.27      0.00      6.00      9.00     15.00      25.00      365.00
+
+4. CHURNED vs NOT CHURNED (mean and median)
+churn_90d                                0         1
+age                       mean       36.25     36.08
+                          median     36.00     36.00
+annual_income_inr_raw     mean    60621.04  59620.56
+                          median  52121.50  52121.50
+account_tenure_months     mean       36.94     27.40
+                          median     37.00     24.00
+monthly_transactions      mean        7.81      7.25
+                          median      7.00      7.00
+monthly_spend_inr_raw     mean      805.37    772.45
+                          median    707.52    695.17
+average_balance_inr_raw   mean     9296.57   9042.45
+                          median   7431.81   7431.81
+failed_payments_6m        mean        0.35      0.87
+                          median      0.00      1.00
+support_tickets_6m        mean        0.55      0.99
+                          median      0.00      1.00
+days_since_last_login_raw mean       10.94     12.92
+                          median      9.00     11.00
+
+CHURN RATE BY BEHAVIOUR BAND
+
+inactivity_band
+                 customers  churn_rate
+inactivity_band                       
+0-7                  37321      0.0403
+8-14                 37414      0.0487
+15-30                23033      0.0618
+31-60                 2030      0.1163
+60+                     52      0.0962
+
+txn_band
+          customers  churn_rate
+txn_band                       
+0-2            2539      0.0886
+3-5           21964      0.0591
+6-8           38214      0.0500
+9-12          29306      0.0428
+13+            7827      0.0390
+
+balance_band
+              customers  churn_rate
+balance_band                       
+Q1 lowest         19970      0.0510
+Q2                19970      0.0512
+Q3                19970      0.0500
+Q4                19970      0.0488
+Q5 highest        19970      0.0490
+
+failed_band
+             customers  churn_rate
+failed_band                       
+0                71986      0.0346
+1                20550      0.0658
+2                 5462      0.1276
+3+                1852      0.2462
+
+5. CORRELATION WITH CHURN (sorted)
+failed_payments_6m           0.16
+support_tickets_6m           0.12
+account_tenure_months       -0.10
+days_since_last_login_raw    0.05
+monthly_transactions        -0.04
+auto_save_enabled           -0.04
+has_savings_goal            -0.02
+average_balance_inr_raw     -0.01
+annual_income_inr_raw       -0.01
+monthly_spend_inr_raw       -0.01
+age                         -0.00
+Name: churn_90d, dtype: float64
+
+Predictor pairs with |correlation| > 0.7: none
+
+6. CHURN RATE WHEN A VALUE WAS ORIGINALLY MISSING
+annual_income_inr_missing: {0: 0.0501, 1: 0.049}
+monthly_spend_inr_missing: {0: 0.0499, 1: 0.0517}
+average_balance_inr_missing: {0: 0.0499, 1: 0.053}
+failed_payments_6m_missing: {0: 0.0499, 1: 0.053}
+days_since_last_login_missing: {0: 0.05, 1: 0.0494}

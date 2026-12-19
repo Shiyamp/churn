@@ -1,0 +1,6 @@
+income_band,customers,churn_rate
+Q1 lowest,19971,0.0533
+Q2,19970,0.0483
+Q3,19969,0.0508
+Q4,19970,0.0502
+Q5 highest,19970,0.0475

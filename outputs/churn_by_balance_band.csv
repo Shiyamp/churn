@@ -1,0 +1,6 @@
+balance_band,customers,churn_rate
+Q1 lowest,19970,0.051
+Q2,19970,0.0512
+Q3,19970,0.05
+Q4,19970,0.0488
+Q5 highest,19970,0.049

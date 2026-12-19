@@ -1,0 +1,13 @@
+,age,annual_income_inr_raw,account_tenure_months,monthly_transactions,monthly_spend_inr_raw,average_balance_inr_raw,failed_payments_6m,support_tickets_6m,days_since_last_login_raw,has_savings_goal,auto_save_enabled,churn_90d
+age,1.0,0.01,0.0,0.0,0.0,0.0,0.0,-0.0,0.0,-0.0,-0.0,-0.0
+annual_income_inr_raw,0.01,1.0,0.0,-0.0,-0.0,0.22,0.0,-0.0,-0.0,0.0,0.0,-0.01
+account_tenure_months,0.0,0.0,1.0,-0.0,-0.01,0.0,-0.0,0.01,0.0,0.0,-0.0,-0.1
+monthly_transactions,0.0,-0.0,-0.0,1.0,0.41,-0.0,-0.09,-0.08,-0.0,0.0,0.0,-0.04
+monthly_spend_inr_raw,0.0,-0.0,-0.01,0.41,1.0,-0.0,-0.02,-0.02,0.0,-0.0,0.0,-0.01
+average_balance_inr_raw,0.0,0.22,0.0,-0.0,-0.0,1.0,-0.0,0.0,-0.0,-0.0,0.0,-0.01
+failed_payments_6m,0.0,0.0,-0.0,-0.09,-0.02,-0.0,1.0,0.17,0.0,0.01,-0.0,0.16
+support_tickets_6m,-0.0,-0.0,0.01,-0.08,-0.02,0.0,0.17,1.0,-0.0,0.0,-0.0,0.12
+days_since_last_login_raw,0.0,-0.0,0.0,-0.0,0.0,-0.0,0.0,-0.0,1.0,0.0,-0.0,0.05
+has_savings_goal,-0.0,0.0,0.0,0.0,-0.0,-0.0,0.01,0.0,0.0,1.0,0.39,-0.02
+auto_save_enabled,-0.0,0.0,-0.0,0.0,0.0,0.0,-0.0,-0.0,-0.0,0.39,1.0,-0.04
+churn_90d,-0.0,-0.01,-0.1,-0.04,-0.01,-0.01,0.16,0.12,0.05,-0.02,-0.04,1.0

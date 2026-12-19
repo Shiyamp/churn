@@ -1,0 +1,5 @@
+region,customers,churn_rate
+Metro,31707,0.0489
+Rural,11989,0.054
+Tier 1,27320,0.0497
+Tier 2,28834,0.0498

@@ -1,0 +1,44 @@
+{
+  "rows_raw": 100000,
+  "missing_values_total": 20301,
+  "duplicate_rows": 0,
+  "duplicate_customer_ids": 0,
+  "login_placeholder_999": 9,
+  "negative_annual_income_inr": 0,
+  "negative_monthly_spend_inr": 0,
+  "negative_average_balance_inr": 0,
+  "negative_account_tenure_months": 0,
+  "negative_monthly_transactions": 0,
+  "negative_failed_payments_6m": 0,
+  "negative_support_tickets_6m": 0,
+  "negative_days_since_last_login": 0,
+  "dropped_invalid_age": 150,
+  "dropped_invalid_target": 0,
+  "invalid_flag_has_savings_goal": 0,
+  "invalid_flag_auto_save_enabled": 0,
+  "zero_txn_but_spend": 87,
+  "iqr_outliers_annual_income_inr": 4641,
+  "iqr_bounds_annual_income_inr": [
+    0.0,
+    129915.5
+  ],
+  "iqr_outliers_monthly_spend_inr": 2917,
+  "iqr_bounds_monthly_spend_inr": [
+    0.0,
+    1681.78
+  ],
+  "iqr_outliers_average_balance_inr": 6287,
+  "iqr_bounds_average_balance_inr": [
+    0.0,
+    18854.05
+  ],
+  "iqr_outliers_days_since_last_login": 2920,
+  "iqr_bounds_days_since_last_login": [
+    0.0,
+    28.5
+  ],
+  "rows_clean": 99850,
+  "missing_after_cleaning": 0,
+  "duplicates_after_cleaning": 0,
+  "churn_rate": 0.05
+}
